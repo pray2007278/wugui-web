@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1F3864">
+  <title>物归 · 校园失物招领</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="phone" id="app">
+    <header class="topbar">
+      <div class="brand" data-action="home">
+        <div class="logo">物</div>
+        <div>
+          <div class="brand-title">物归</div>
+          <div class="brand-sub">校园失物招领</div>
+        </div>
+      </div>
+      <button class="icon-btn" data-action="home" aria-label="首页">⌂</button>
+    </header>
+
+    <main id="main"></main>
+
+    <nav class="tabbar">
+      <button class="tab active" data-action="home" data-tab="home">
+        <span class="tab-ico">⌂</span><span>首页</span>
+      </button>
+      <button class="tab tab-publish" data-action="publish" data-tab="publish">
+        <span class="plus">＋</span><span>发布</span>
+      </button>
+      <button class="tab" data-action="mine" data-tab="mine">
+        <span class="tab-ico">☰</span><span>我的</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
